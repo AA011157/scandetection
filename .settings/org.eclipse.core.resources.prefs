@@ -1,0 +1,8 @@
+eclipse.preferences.version=1
+encoding//src/test/java/base/BaseTest.java=UTF-8
+encoding//src/test/java/hooks/hooks.java=UTF-8
+encoding//src/test/java/stepdefinition/ScamSteps.java=UTF-8
+encoding//src/test/java/tests/LoginTest.java=UTF-8
+encoding//src/test/java/utils/DriverFactory.java=UTF-8
+encoding//src/test/java/utils/ExcelUtil.java=UTF-8
+encoding//src/test/resources/features/check.feature=UTF-8

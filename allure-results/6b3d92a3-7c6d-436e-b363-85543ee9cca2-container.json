@@ -1,0 +1,1 @@
+{"uuid":"6b3d92a3-7c6d-436e-b363-85543ee9cca2","name":"Surefire suite","children":["cb4362cc-e67e-47dc-a97b-e86f2a484618"],"befores":[{"name":"runApiTests","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1776765060752,"stop":1776765060771}],"afters":[],"start":1776765060733,"stop":1776765062803}

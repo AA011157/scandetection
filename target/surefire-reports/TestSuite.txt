@@ -1,0 +1,15 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 14.65 s <<< FAILURE! -- in TestSuite
+runners.TestRunner.runScenario["Scan URLs", "Scam Detection   # ✅ THIS LINE IS MISSING"](3) -- Time elapsed: 2.745 s <<< FAILURE!
+java.lang.AssertionError: expected [safe] but found [scam]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at org.testng.Assert.assertEquals(Assert.java:666)
+	at stepdefinition.ScamSteps.validate(ScamSteps.java:49)
+	at ✽.result should match expected(file:///C:/Users/Aaditi%20Bedarkar/Desktop/capg/java%20testing/scamdetection/src/test/resources/features/check.feature:9)
+

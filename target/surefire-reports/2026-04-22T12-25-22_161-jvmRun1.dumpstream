@@ -1,0 +1,39 @@
+# Created at 2026-04-22T12:25:26.771
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release'.
+
+# Created at 2026-04-22T12:25:26.777
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release'.
+
+# Created at 2026-04-22T12:25:26.844
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release'.
+
+# Created at 2026-04-22T12:25:28.616
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release'.
+
+# Created at 2026-04-22T12:25:28.909
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Creating summariser <summary>'.
+
+# Created at 2026-04-22T12:25:28.946
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Created the tree successfully using src/test/resources/jmeter/scam_api_test.jmx'.
+
+# Created at 2026-04-22T12:25:28.972
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Starting standalone test @ 2026 Apr 22 12:25:28 GMT+05:30 (1776840928918)'.
+
+# Created at 2026-04-22T12:25:30.014
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Waiting for possible Shutdown/StopTestNow/HeapDump/ThreadDump message on port 4445'.
+
+# Created at 2026-04-22T12:25:30.250
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'summary +      1 in 00:00:01 =    1.2/s Avg:   581 Min:   581 Max:   581 Err:     0 (0.00%) Active: 2 Started: 2 Finished: 0'.
+
+# Created at 2026-04-22T12:25:34.102
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'summary +      9 in 00:00:04 =    2.2/s Avg:   385 Min:   329 Max:   516 Err:     0 (0.00%) Active: 0 Started: 10 Finished: 10'.
+
+# Created at 2026-04-22T12:25:34.102
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'summary =     10 in 00:00:05 =    2.0/s Avg:   405 Min:   329 Max:   581 Err:     0 (0.00%)'.
+
+# Created at 2026-04-22T12:25:34.489
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Tidying up ...    @ 2026 Apr 22 12:25:34 GMT+05:30 (1776840934101)'.
+
+# Created at 2026-04-22T12:25:34.490
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '... end of run'.
+

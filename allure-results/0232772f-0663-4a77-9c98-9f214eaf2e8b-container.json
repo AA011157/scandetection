@@ -1,0 +1,1 @@
+{"uuid":"0232772f-0663-4a77-9c98-9f214eaf2e8b","name":"Default suite","children":["3b26f4f8-d0de-41e4-aace-9833c2d59d82"],"befores":[{"name":"runApiTests","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1776766707298,"stop":1776766707323}],"afters":[],"start":1776766707278,"stop":1776766708205}
